@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save the Date | 2027.01.30</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Noto+Serif+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0b1613',      /* 格式高い深みのあるディープフォレストグリーン */
+                            sage: '#1e3029',      /* 上品なセージグリーン */
+                            gold: '#d4b26f',      /* 真鍮・アンティークゴールド */
+                            goldLight: '#f3e1be', /* 明るいゴールド */
+                            cream: '#f9f6f0',     /* 柔らかな絹（シルク）のようなオフホワイト */
+                            overlay: 'rgba(11, 22, 19, 0.95)'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Noto Serif JP"', 'serif'],
+                        cinzel: ['"Cinzel"', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif JP', serif;
+            background-color: #0b1613;
+            color: #f9f6f0;
+        }
+        /* 美しい境界線（アンティークゴールドグラデーション） */
+        .gold-line {
+            background: linear-gradient(to right, transparent, #d4b26f, transparent);
+            height: 1px;
+            width: 100%;
+        }
+        /* フェードインアニメーション */
+        .fade-in {
+            animation: fadeIn 1.5s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* カスタムスクロールバー（ダッシュボード用） */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0b1613;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #d4b26f;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-between overflow-x-hidden selection:bg-brand-gold selection:text-brand-dark">
+
+    <!-- メインコンテンツ -->
+    <main class="w-full max-w-lg px-6 py-12 flex-grow flex flex-col justify-center items-center">
+        
+        <!-- ================= HEADER SECTION ================= -->
+        <div class="text-center w-full mb-8 fade-in">
+            <p class="font-cinzel text-brand-gold tracking-[0.4em] text-xs font-semibold uppercase mb-2">Save the Date</p>
+            <h1 class="font-cinzel text-4xl md:text-5xl text-brand-cream font-medium tracking-widest mb-3">2027.01.30</h1>
+            
+            <p class="font-serif text-sm tracking-[0.3em] text-brand-gold/90 font-medium">
+                洸也 ＆ 梨々花
+            </p>
+
+            <div class="gold-line my-6"></div>
+        </div>
+
+        <!-- ================= INFO CARD (VENUE & TIME) ================= -->
+        <div class="w-full bg-brand-sage/40 border border-brand-gold/30 rounded-2xl p-6 mb-6 text-center shadow-2xl fade-in">
+            <p class="text-[10px] text-brand-gold tracking-[0.25em] font-semibold uppercase mb-2">Wedding Information</p>
+            <div class="text-2xl font-semibold tracking-widest text-brand-cream mb-4">
+                2027年1月30日 <span class="text-base font-normal text-brand-gold">(土)</span>
+            </div>
+            
+            <div class="space-y-4 border-t border-brand-gold/20 pt-4 text-left">
+                <div class="flex items-start gap-3">
+                    <i class="fa-solid fa-clock text-brand-gold mt-1 text-sm"></i>
+                    <div>
+                        <span class="block text-[10px] text-brand-gold font-medium mb-0.5">挙式時間</span>
+                        <span class="text-sm font-medium text-brand-cream">18:45 挙式開始</span>
+                        <span class="block text-[9px] text-brand-cream/50 mt-0.5">※夕方からの挙式となりますのでお気をつけてお越しください</span>
+                    </div>
+                </div>
+                
+                <div class="flex items-start gap-3 border-t border-brand-gold/10 pt-3">
+                    <i class="fa-solid fa-map-location-dot text-brand-gold mt-1 text-sm"></i>
+                    <div>
+                        <span class="block text-[10px] text-brand-gold font-medium mb-0.5">式場・会場</span>
+                        <span class="text-sm font-semibold text-brand-cream block">THE GARDEN ORIENTAL OSAKA</span>
+                        <span class="text-[11px] text-brand-cream/60 mt-0.5 block">
+                            〒534-0026 大阪府大阪市都島区網島町10-35
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= IMPORTANT NOTICE ================= -->
+        <div class="w-full bg-brand-sage/10 border border-brand-gold/10 rounded-xl p-5 mb-6 text-center fade-in">
+            <p class="text-brand-gold font-semibold text-xs tracking-wider flex items-center justify-center gap-1.5 mb-2.5">
+                <i class="fa-solid fa-circle-info"></i> 事前のご出欠確認について
+            </p>
+            <div class="text-[11px] md:text-xs text-brand-cream/85 text-left leading-relaxed space-y-2">
+                <p>
+                    日頃よりお世話になっている皆様へ、挙式日程が決まりましたので、スケジュール確保のお願いを兼ねてご連絡いたしました。
+                </p>
+                <p class="text-brand-gold font-medium">
+                    ※今回は正式な招待状ではなく、式場への大まかな人数報告および、遠方からお越しいただく方のサポート（お車代・ご宿泊）を事前に検討するための【仮の確認】となります。
+                </p>
+                <p>
+                    現時点での目安（ご予定）で結構ですので、誠に恐れ入りますが以下のフォームよりご回答をいただけますと幸いです。後日改めて、正式なご案内（招待状）をお送りいたします。
+                </p>
+            </div>
+        </div>
+
+        <!-- ================= SURVEY FORM ================= -->
+        <div id="form-container" class="w-full bg-brand-sage/20 border border-brand-gold/30 rounded-xl p-6 md:p-8 fade-in">
+            <h3 class="text-center font-semibold text-brand-gold tracking-widest text-sm mb-6 pb-2 border-b border-brand-gold/20">
+                事前回答アンケート
+            </h3>
+            
+            <form id="rsvp-form" class="space-y-5">
+                <!-- 氏名 -->
+                <div>
+                    <label class="block text-[11px] text-brand-gold font-bold tracking-wider mb-1.5" for="guest-name">
+                        お名前（フルネーム） <span class="text-red-400">*</span>
+                    </label>
+                    <input type="text" id="guest-name" name="name" required placeholder="例：山田 太郎"
+                           class="w-full bg-brand-dark border border-brand-gold/25 rounded-lg py-2.5 px-3 text-brand-cream text-sm placeholder-brand-cream/30 focus:outline-none focus:ring-1 focus:ring-brand-gold focus:border-brand-gold transition">
+                </div>
+
+                <!-- よみがな -->
+                <div>
+                    <label class="block text-[11px] text-brand-gold font-bold tracking-wider mb-1.5" for="guest-kana">
+                        お名前（ふりがな） <span class="text-red-400">*</span>
+                    </label>
+                    <input type="text" id="guest-kana" name="kana" required placeholder="例：やまだ たろう"
+                           class="w-full bg-brand-dark border border-brand-gold/25 rounded-lg py-2.5 px-3 text-brand-cream text-sm placeholder-brand-cream/30 focus:outline-none focus:ring-1 focus:ring-brand-gold focus:border-brand-gold transition">
+                </div>
+
+                <!-- 新郎新婦との関係 -->
+                <div>
+                    <label class="block text-[11px] text-brand-gold font-bold tracking-wider mb-1.5" for="guest-relationship">
+                        新郎新婦とのご関係 <span class="text-red-400">*</span>
+                    </label>
+                    <select id="guest-relationship" name="relationship" required
+                            class="w-full bg-brand-dark border border-brand-gold/25 rounded-lg py-2.5 px-3 text-brand-cream text-sm focus:outline-none focus:ring-1 focus:ring-brand-gold focus:border-brand-gold transition">
+                        <option value="" disabled selected>選択してください</option>
+                        <option value="新郎友人">新郎 友人</option>
+                        <option value="新婦友人">新婦 友人</option>
+                        <option value="新郎親族">新郎 親族</option>
+                        <option value="新婦親族">新婦 親族</option>
+                        <option value="新郎職場関係">新郎 会社・仕事関係</option>
+                        <option value="新婦職場関係">新婦 会社・仕事関係</option>
+                        <option value="その他">その他</option>
+                    </select>
+                </div>
+
+                <!-- 現時点の出欠 -->
+                <div>
+                    <span class="block text-[11px] text-brand-gold font-bold tracking-wider mb-2">
+                        現時点でのご出席予定 <span class="text-red-400">*</span>
+                    </span>
+                    <div class="space-y-2">
+                        <label class="flex items-center gap-3 p-2.5 bg-brand-dark/60 border border-brand-gold/15 rounded-lg cursor-pointer hover:border-brand-gold/40 transition">
+                            <input type="radio" name="attendance" value="出席予定" required class="accent-brand-gold h-4 w-4">
+                            <span class="text-xs text-brand-cream font-medium">ご出席（予定）</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 bg-brand-dark/60 border border-brand-gold/15 rounded-lg cursor-pointer hover:border-brand-gold/40 transition">
+                            <input type="radio" name="attendance" value="調整中・行きたい" class="accent-brand-gold h-4 w-4">
+                            <span class="text-xs text-brand-cream font-medium">ご調整中（予定）</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 bg-brand-dark/60 border border-brand-gold/15 rounded-lg cursor-pointer hover:border-brand-gold/40 transition">
+                            <input type="radio" name="attendance" value="欠席予定" class="accent-brand-gold h-4 w-4">
+                            <span class="text-xs text-brand-cream/60">あいにくご欠席（予定）</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 都道府県 -->
+                <div>
+                    <label class="block text-[11px] text-brand-gold font-bold tracking-wider mb-1" for="guest-prefecture">
+                        ご在住の都道府県 <span class="text-red-400">*</span>
+                    </label>
+                    <p class="text-[9px] text-brand-cream/40 mb-2 leading-normal">
+                        ※遠方のゲストの皆様へお車代やご宿泊の手配（おもてなし）を事前に検討するためご回答をいただいております。
+                    </p>
+                    <select id="guest-prefecture" name="prefecture" required
+                            class="w-full bg-brand-dark border border-brand-gold/25 rounded-lg py-2.5 px-3 text-brand-cream text-sm focus:outline-none focus:ring-1 focus:ring-brand-gold focus:border-brand-gold transition">
+                        <option value="" disabled selected>選択してください</option>
+                        <optgroup label="関西地域">
+                            <option value="大阪府">大阪府</option>
+                            <option value="京都府">京都府</option>
+                            <option value="兵庫県">兵庫県</option>
+                            <option value="滋賀県">滋賀県</option>
+                            <option value="奈良県">奈良県</option>
+                            <option value="和歌山県">和歌山県</option>
+                        </optgroup>
+                        <optgroup label="その他都道府県">
+                            <option value="北海道">北海道</option>
+                            <option value="青森県">青森県</option>
+                            <option value="岩手県">岩手県</option>
+                            <option value="宮城県">宮城県</option>
+                            <option value="秋田県">秋田県</option>
+                            <option value="山形県">山形県</option>
+                            <option value="福島県">福島県</option>
+                            <option value="茨城県">茨城県</option>
+                            <option value="栃木県">栃木県</option>
+                            <option value="群馬県">群馬県</option>
+                            <option value="埼玉県">埼玉県</option>
+                            <option value="千葉県">千葉県</option>
+                            <option value="東京都">東京都</option>
+                            <option value="神奈川県">神奈川県</option>
+                            <option value="新潟県">新潟県</option>
+                            <option value="富山県">富山県</option>
+                            <option value="石川県">石川県</option>
+                            <option value="福井県">福井県</option>
+                            <option value="山梨県">山梨県</option>
+                            <option value="長野県">長野県</option>
+                            <option value="岐阜県">岐阜県</option>
+                            <option value="静岡県">静岡県</option>
+                            <option value="愛知県">愛知県</option>
+                            <option value="三重県">三重県</option>
+                            <option value="鳥取県">鳥取県</option>
+                            <option value="島根県">島根県</option>
+                            <option value="岡山県">岡山県</option>
+                            <option value="広島県">広島県</option>
+                            <option value="山口県">山口県</option>
+                            <option value="徳島県">徳島県</option>
+                            <option value="香川県">香川県</option>
+                            <option value="愛媛県">愛媛県</option>
+                            <option value="高知県">高知県</option>
+                            <option value="福岡県">福岡県</option>
+                            <option value="佐賀県">佐賀県</option>
+                            <option value="長崎県">長崎県</option>
+                            <option value="熊本県">熊本県</option>
+                            <option value="大分県">大分県</option>
+                            <option value="宮崎県">宮崎県</option>
+                            <option value="鹿児島県">鹿児島県</option>
+                            <option value="沖縄県">沖縄県</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <!-- アレルギーの有無 -->
+                <div>
+                    <span class="block text-[11px] text-brand-gold font-bold tracking-wider mb-2">
+                        お身体に合わない食材（アレルギー）の有無 <span class="text-red-400">*</span>
+                    </span>
+                    <div class="grid grid-cols-2 gap-3 mb-2.5">
+                        <label class="flex items-center justify-center gap-2 p-2.5 bg-brand-dark/60 border border-brand-gold/15 rounded-lg cursor-pointer hover:border-brand-gold/40 transition">
+                            <input type="radio" name="has_allergy" value="なし" required class="accent-brand-gold h-4 w-4" onchange="toggleAllergyDetail(false)">
+                            <span class="text-xs text-brand-cream">なし</span>
+                        </label>
+                        <label class="flex items-center justify-center gap-2 p-2.5 bg-brand-dark/60 border border-brand-gold/15 rounded-lg cursor-pointer hover:border-brand-gold/40 transition">
+                            <input type="radio" name="has_allergy" value="あり" class="accent-brand-gold h-4 w-4" onchange="toggleAllergyDetail(true)">
+                            <span class="text-xs text-brand-cream">あり</span>
+                        </label>
+                    </div>
+                    
+                    <!-- ありの場合の詳細入力 -->
+                    <div id="allergy-detail-container" class="hidden transition-all duration-300">
+                        <label class="block text-[10px] text-brand-gold/80 mb-1" for="allergy-detail">
+                            該当する食材を具体的にご記入ください
+                        </label>
+                        <input type="text" id="allergy-detail" name="allergy_detail" placeholder="例：えび、そば（調味料程度なら可 等）"
+                               class="w-full bg-brand-dark border border-brand-gold/20 rounded-lg py-2 px-3 text-brand-cream text-xs focus:outline-none focus:ring-1 focus:ring-brand-gold">
+                    </div>
+                </div>
+
+                <!-- メッセージ・お祝いの一言 -->
+                <div>
+                    <label class="block text-[11px] text-brand-gold font-bold tracking-wider mb-1" for="guest-message">
+                        メッセージ・ご要望など（任意）
+                    </label>
+                    <textarea id="guest-message" name="message" rows="3" placeholder="お祝いのメッセージや、ご質問・ご要望などがございましたらご自由にご記入ください。"
+                              class="w-full bg-brand-dark border border-brand-gold/20 rounded-lg py-2.5 px-3 text-brand-cream text-sm placeholder-brand-cream/30 focus:outline-none focus:ring-1 focus:ring-brand-gold focus:border-brand-gold transition"></textarea>
+                </div>
+
+                <!-- 送信ボタン -->
+                <div class="pt-2">
+                    <button type="submit" id="submit-btn"
+                            class="w-full bg-brand-gold hover:bg-brand-gold/90 text-brand-dark font-bold text-sm tracking-widest py-3.5 px-6 rounded-lg transition shadow-lg flex items-center justify-center gap-2">
+                        <span>ご回答を送信する</span>
+                        <i class="fa-solid fa-paper-plane text-xs"></i>
+                    </button>
+                    <p class="text-center text-[9px] text-brand-cream/40 mt-3 leading-relaxed">
+                        ※一度回答を送信した後でも、同じお名前で再回答いただければ上書き更新されます。<br>
+                        ※ご予定が確定していない場合でも、現時点の状況でご回答いただけますと幸いです。
+                    </p>
+                </div>
+            </form>
+        </div>
+
+        <!-- ================= SUCCESS SCREEN ================= -->
+        <div id="success-container" class="hidden w-full text-center py-12 px-6 bg-brand-sage/40 border border-brand-gold/30 rounded-xl fade-in">
+            <div class="text-4xl text-brand-gold mb-4">
+                <i class="fa-regular fa-circle-check"></i>
+            </div>
+            <h3 class="text-xl font-bold text-brand-gold tracking-widest mb-3">回答の送信が完了しました</h3>
+            
+            <!-- 上書きなのか新規登録なのかを動的に表示する箇所 -->
+            <div id="submission-notif" class="bg-brand-dark/60 border border-brand-gold/20 px-4 py-3 rounded-lg text-xs text-brand-cream/90 inline-block mb-6">
+                <!-- 動的にメッセージが挿入されます -->
+            </div>
+
+            <p class="text-xs md:text-sm text-brand-cream/80 leading-relaxed mb-6">
+                お忙しいなか回答にご協力いただき、誠にありがとうございました。<br>
+                お送りいただいた内容は大切に確認させていただきます。
+            </p>
+            
+            <div class="w-full h-[1px] bg-brand-gold/15 my-6"></div>
+            
+            <p class="text-[11px] text-brand-cream/60 leading-relaxed">
+                後日、時期が近づきましたら正式な招待状をお送りいたします。<br>
+                皆様にお会いできる日を、心より楽しみにしております。
+            </p>
+            
+            <div class="mt-8 flex justify-center gap-4">
+                <button onclick="resetForm()" class="text-xs text-brand-gold/60 hover:text-brand-gold underline decoration-dashed">
+                    回答を修正する
+                </button>
+            </div>
+        </div>
+
+        <!-- ================= PASSWORD MODAL FOR ADMIN ================= -->
+        <div id="password-modal" class="hidden fixed inset-0 flex items-center justify-center bg
+...
